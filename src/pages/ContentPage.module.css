@@ -1,0 +1,339 @@
+/* ── SHARED STYLES FOR ALL CONTENT PAGES ── */
+
+.callout {
+  background: rgba(232,217,190,0.06);
+  border-left: 2px solid var(--beige);
+  border-radius: 0 10px 10px 0;
+  padding: 20px 24px;
+  margin-bottom: 48px;
+  color: var(--white-off);
+  font-size: 1.02rem;
+  font-weight: 500;
+  line-height: 1.75;
+}
+
+.callout strong {
+  color: var(--white);
+}
+
+.section {
+  margin-bottom: 52px;
+}
+
+.section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.p {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+
+.p strong {
+  color: var(--white-off);
+  font-weight: 600;
+}
+
+.p:last-child {
+  margin-bottom: 0;
+}
+
+.ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.li {
+  display: flex;
+  gap: 12px;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.li::before {
+  content: '—';
+  color: var(--beige-dark);
+  flex-shrink: 0;
+  margin-top: 1px;
+  font-weight: 300;
+}
+
+.li strong {
+  color: var(--white-off);
+  font-weight: 600;
+}
+
+.ol {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  counter-reset: ol-counter;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oli {
+  display: flex;
+  gap: 14px;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  counter-increment: ol-counter;
+}
+
+.oli::before {
+  content: counter(ol-counter) '.';
+  color: var(--beige-mid);
+  flex-shrink: 0;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-top: 2px;
+  min-width: 16px;
+}
+
+.oli strong {
+  color: var(--white-off);
+  font-weight: 600;
+}
+
+/* ── QUOTE BLOCK (inner blockquote) ── */
+.quote {
+  border-left: 2px solid var(--border);
+  padding: 14px 20px;
+  margin: 20px 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+.quoteAttrib {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+/* ── ARABIC TEXT ── */
+.arabic {
+  direction: rtl;
+  font-size: 1.25rem;
+  line-height: 2;
+  color: var(--beige-light);
+  text-align: right;
+  margin: 12px 0 6px;
+  font-family: 'Amiri', 'Traditional Arabic', serif;
+}
+
+.arabicTranslation {
+  color: var(--text-secondary);
+  font-style: italic;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.arabicSource {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.arabicBlock {
+  background: rgba(232,217,190,0.04);
+  border: 1px solid rgba(232,217,190,0.12);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 24px 0;
+}
+
+/* ── DIVIDER ── */
+.divider {
+  border: none;
+  border-top: 1px solid var(--border-soft);
+  margin: 48px 0;
+}
+
+/* ── CLOSING QUOTE ── */
+.closingQuote {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-soft);
+  text-align: center;
+}
+
+.closingQuoteText {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  color: var(--white-dim);
+  line-height: 1.55;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.closingQuoteAttrib {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ── TABLE ── */
+.tableWrapper {
+  overflow-x: auto;
+  margin: 20px 0;
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.table th {
+  background: rgba(232,217,190,0.07);
+  color: var(--white-off);
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-soft);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 12px 16px;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.table td strong {
+  color: var(--white-off);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tr:nth-child(even) td {
+  background: rgba(255,255,255,0.015);
+}
+
+/* ── CHECKLIST ── */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.checkBox {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--border);
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  background: transparent;
+}
+
+/* ── LABEL ── */
+.label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--beige-mid);
+  margin-bottom: 6px;
+}
+
+/* ── HIGHLIGHT BOX ── */
+.highlight {
+  background: rgba(232,217,190,0.06);
+  border: 1px solid rgba(232,217,190,0.15);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 20px 0;
+}
+
+.highlight p {
+  color: var(--white-off);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.highlight p + p {
+  margin-top: 12px;
+}
+
+.highlight strong {
+  color: var(--white);
+}
+
+/* ── STEP BADGE ── */
+.stepBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(232,217,190,0.08);
+  border: 1px solid rgba(232,217,190,0.2);
+  color: var(--beige-mid);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 12px;
+}
+
+/* ── IMPORTANT NOTE ── */
+.importantNote {
+  background: rgba(232,217,190,0.05);
+  border-left: 2px solid var(--beige-dark);
+  padding: 14px 18px;
+  border-radius: 0 8px 8px 0;
+  margin: 16px 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.importantNote strong {
+  color: var(--white-off);
+}

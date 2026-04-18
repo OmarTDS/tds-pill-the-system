@@ -1,0 +1,119 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── MAIN LAYOUT ── */
+.main {
+  flex: 1;
+  max-width: 880px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 28px 100px;
+}
+
+/* ── BODY TEXT ── */
+.bodyText {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.85;
+  margin-bottom: 24px;
+}
+
+.bodyText strong {
+  color: var(--white-off);
+  font-weight: 600;
+}
+
+/* ── INFO BOX ── */
+.infoBox {
+  background: rgba(232, 217, 190, 0.04);
+  border: 1px solid rgba(232, 217, 190, 0.14);
+  border-radius: var(--radius);
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.85;
+}
+
+.infoBox strong {
+  color: var(--white-off);
+  font-weight: 600;
+}
+
+/* ── CARDS GRID (2-col) ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 12px;
+}
+
+/* ── TOOLS LIST (single col) ── */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ── CLOSING QUOTE ── */
+.closingQuote {
+  margin-top: 64px;
+  border-top: 1px solid var(--border-soft);
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.quoteText {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--white-dim);
+  max-width: 540px;
+  line-height: 1.55;
+}
+
+.attribution {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ── FOOTER ── */
+.footer {
+  text-align: center;
+  padding: 32px 24px;
+  border-top: 1px solid var(--border-soft);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.footer strong {
+  color: var(--white-dim);
+}
+
+.footer a {
+  color: var(--beige-mid);
+  transition: color 0.2s;
+}
+
+.footer a:hover {
+  color: var(--beige);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .main { padding: 0 18px 72px; }
+  .infoBox { padding: 22px 20px; }
+  .grid { grid-template-columns: 1fr; }
+}
